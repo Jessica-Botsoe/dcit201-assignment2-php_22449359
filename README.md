@@ -1,3 +1,6 @@
+// Name: Jessica Makafui Botsoe
+// Student ID: 22449359
+
 ## Encapsulation: `private` vs `readonly`
 
 - **`private` (visibility / access control):** Restricts access to a property or method so it can only be read or modified from inside the class itself. External code cannot read or overwrite it directly.
